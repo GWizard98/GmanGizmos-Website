@@ -49,7 +49,7 @@ class MatrixRain {
     
     draw() {
         // Fade effect for trail
-        this.ctx.fillStyle = 'rgba(5, 7, 17, 0.05)';
+        this.ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
         this.ctx.fillRect(0, 0, this.canvas.width, this.canvas.height);
         
         this.ctx.font = this.fontSize + 'px monospace';
