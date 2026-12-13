@@ -1,517 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | GmanGizmos Software Development</title>
-    <meta name="description" content="Full-stack software development - SaaS platforms, fintech applications, cybersecurity solutions, and enterprise systems. Custom software built with precision.">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/services.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services and prices | GmanGizmos</title>
+  <meta name="description" content="Website and app hosting, business VPN, uptime monitoring, camera remote access and private office tools, with starting prices.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Matrix Rain Canvas -->
-    <canvas id="matrixCanvas"></canvas>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <span class="logo-g">G</span>manGizmos
-            </a>
-            <button class="mobile-menu-toggle" id="mobileMenuToggle">
-                <i class="fas fa-bars"></i>
-            </button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="services.html" class="nav-link active">Services</a></li>
-                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
-                <li><a href="about.html" class="nav-link">About</a></li>
-                <li><a href="contact.html" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1>Services</h1>
-            <p class="header-subtitle">Full-stack software solutions - from SaaS platforms to enterprise systems, delivering results with military precision</p>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <a href="tel:+13056099319">Call 305-609-9319</a>
+      <a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="index.html">Gman<span>Gizmos</span></a>
+      <nav aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn small" href="tel:+13056099319">Call now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Services and prices</h1>
+        <p class="lead">Five managed services for small offices. Prices below are starting points; you get a fixed written quote after a free call.</p>
+      </div>
     </section>
 
-    <!-- Services Grid -->
-    <section class="services-section">
-        <div class="container">
-            
-            <!-- Service 1: SaaS Platform Development -->
-            <div class="service-card featured" id="saas">
-                <div class="service-badge">Most Popular</div>
-                <div class="service-number">01</div>
-                <div class="service-content">
-                    <div class="service-icon">
-                        <i class="fas fa-cloud"></i>
-                    </div>
-                    <h2>SaaS Platform Development</h2>
-                    <p class="service-description">
-                        Full-featured software-as-a-service applications with subscription management, multi-tenancy, and cloud infrastructure. Like AeroSign and AeroVault.
-                    </p>
-                    <div class="service-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>User authentication & authorization</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Subscription & payment processing</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Multi-tenant architecture</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Cloud infrastructure (AWS/Azure)</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Admin dashboards & analytics</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>API development & documentation</span>
-                        </div>
-                    </div>
-                    <div class="service-footer">
-                        <div class="service-price">
-                            <span class="price-label">Pricing</span>
-                            <span class="price-value">Discuss Price</span>
-                        </div>
-                        <div class="service-actions">
-                            <a href="contact.html?service=saas" class="btn btn-primary">
-                                <i class="fas fa-arrow-right"></i>
-                                Get Started
-                            </a>
-                            <a href="payment.html#pay-saas" class="btn btn-secondary btn-pay">
-                                <i class="fab fa-paypal"></i>
-                                Pay Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section>
+      <div class="wrap">
+        <article class="service" id="hosting">
+          <h2>Website and app hosting</h2>
+          <p class="sub">For contractors, salons, restaurants, churches, nonprofits and small online shops that want their site handled for them.</p>
+          <div class="meta">
+            <span class="price">Website: from $49/month</span>
+            <span class="price">Web app: from $149/month</span>
+            <span class="price">Setup or move: from $250</span>
+          </div>
+          <ul>
+            <li>Your site or app on its own private cloud server</li>
+            <li>SSL certificate (the padlock) set up and renewed</li>
+            <li>Weekly updates and daily backups, with a monthly test restore</li>
+            <li>Uptime monitoring with text alerts included</li>
+            <li>A set number of small content edits each month</li>
+            <li>New websites can be built and then hosted on the same plan</li>
+          </ul>
+        </article>
 
-            <!-- Service 2: Fintech & Trading System Development -->
-            <div class="service-card" id="fintech">
-                <div class="service-number">02</div>
-                <div class="service-content">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h2>Fintech & Trading System Development</h2>
-                    <p class="service-description">
-                        Custom-built financial technology solutions for businesses. I design and develop trading dashboards, payment integrations, analytics tools, and financial applications — tailored to client requirements.
-                    </p>
-                    <div class="service-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Secure payment integration (Stripe/PayPal)</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Trading algorithms implementation</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Portfolio tracking dashboards</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Real-time market data integration</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Advanced data visualization</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Financial analytics & reporting</span>
-                        </div>
-                    </div>
-                    <div class="service-footer">
-                        <div class="service-price">
-                            <span class="price-label">Pricing</span>
-                            <span class="price-value">Discuss Price</span>
-                        </div>
-                        <div class="service-actions">
-                            <a href="contact.html?service=fintech" class="btn btn-primary">
-                                <i class="fas fa-arrow-right"></i>
-                                Get Started
-                            </a>
-                            <a href="payment.html#pay-fintech" class="btn btn-secondary btn-pay">
-                                <i class="fab fa-paypal"></i>
-                                Pay Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <article class="service" id="vpn">
+          <h2>Business VPN</h2>
+          <p class="sub">For law, accounting, insurance and real estate offices with staff who work from home or in the field.</p>
+          <div class="meta">
+            <span class="price">From $99/month per office (up to 10 users)</span>
+            <span class="price">Setup: from $300 per office</span>
+          </div>
+          <ul>
+            <li>A private WireGuard VPN gateway run just for your business</li>
+            <li>Setup on each staff laptop and phone</li>
+            <li>Access removed the same day someone leaves</li>
+            <li>Monthly health check and security updates</li>
+            <li>Uptime monitoring with text alerts included</li>
+          </ul>
+        </article>
 
-            <!-- Service 3: Cybersecurity Solutions -->
-            <div class="service-card" id="security">
-                <div class="service-number">03</div>
-                <div class="service-content">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h2>Cybersecurity Solutions</h2>
-                    <p class="service-description">
-                        Security-focused applications with encryption, threat detection, and compliance monitoring. Protect your business with enterprise-grade security systems.
-                    </p>
-                    <div class="service-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>End-to-end encryption</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Threat detection & monitoring</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Penetration testing & audits</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Compliance management (SOC 2, GDPR)</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Incident response systems</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Security awareness training</span>
-                        </div>
-                    </div>
-                    <div class="service-footer">
-                        <div class="service-price">
-                            <span class="price-label">Pricing</span>
-                            <span class="price-value">Discuss Price</span>
-                        </div>
-                        <div class="service-actions">
-                            <a href="contact.html?service=security" class="btn btn-primary">
-                                <i class="fas fa-arrow-right"></i>
-                                Get Started
-                            </a>
-                            <a href="payment.html#pay-security" class="btn btn-secondary btn-pay">
-                                <i class="fab fa-paypal"></i>
-                                Pay Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <article class="service" id="monitoring">
+          <h2>Uptime monitoring and alerts</h2>
+          <p class="sub">For any business that loses money when its website, booking page or systems go down.</p>
+          <div class="meta">
+            <span class="price">Free with hosting or VPN</span>
+            <span class="price">On its own: from $19/month (up to 10 checks)</span>
+          </div>
+          <ul>
+            <li>Checks every few minutes, day and night</li>
+            <li>Text and email alerts the moment something goes down</li>
+            <li>A simple status page you can share</li>
+            <li>A short monthly uptime report</li>
+          </ul>
+        </article>
 
-            <!-- Service 4: Enterprise Web Applications -->
-            <div class="service-card" id="enterprise">
-                <div class="service-number">04</div>
-                <div class="service-content">
-                    <div class="service-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h2>Enterprise Web Applications</h2>
-                    <p class="service-description">
-                        Custom business software with complex workflows, integrations, and scalability. CRM systems, inventory management, booking platforms, and internal tools.
-                    </p>
-                    <div class="service-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Modern tech stack (React, Next.js, FastAPI)</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Custom business logic & workflows</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Third-party API integrations</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Role-based access control</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Real-time notifications (WebSockets)</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Performance optimization & scaling</span>
-                        </div>
-                    </div>
-                    <div class="service-footer">
-                        <div class="service-price">
-                            <span class="price-label">Pricing</span>
-                            <span class="price-value">Discuss Price</span>
-                        </div>
-                        <div class="service-actions">
-                            <a href="contact.html?service=enterprise" class="btn btn-primary">
-                                <i class="fas fa-arrow-right"></i>
-                                Get Started
-                            </a>
-                            <a href="payment.html#pay-enterprise" class="btn btn-secondary btn-pay">
-                                <i class="fab fa-paypal"></i>
-                                Pay Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <article class="service" id="cameras">
+          <h2>Camera remote access</h2>
+          <p class="sub">For restaurants, shops, warehouses and landlords who want to see their cameras from their phone without leaving them open to the internet.</p>
+          <div class="meta">
+            <span class="price">From $25/month per site</span>
+            <span class="price">Setup: from $250 per site</span>
+          </div>
+          <ul>
+            <li>Your existing cameras or recorder put behind a private, encrypted connection</li>
+            <li>Open ports on your router closed</li>
+            <li>Phone app set up for the owners and managers you choose</li>
+            <li>Firmware updates and a monthly check</li>
+          </ul>
+          <p class="note">This service covers cameras you already have. For new camera installs, call to talk it through.</p>
+        </article>
 
-            <!-- Service 5: Custom Business Websites -->
-            <div class="service-card" id="websites">
-                <div class="service-number">05</div>
-                <div class="service-content">
-                    <div class="service-icon">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <h2>Custom Business Websites</h2>
-                    <p class="service-description">
-                        Professional websites with modern design and smooth animations. Perfect for businesses, portfolios, and service providers who need a strong online presence.
-                    </p>
-                    <div class="service-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Custom design & branding</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>GSAP animations & effects</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>SEO optimization</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Content management system</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Contact forms & integrations</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Mobile responsive design</span>
-                        </div>
-                    </div>
-                    <div class="service-footer">
-                        <div class="service-price">
-                            <span class="price-label">Pricing</span>
-                            <span class="price-value">Discuss Price</span>
-                        </div>
-                        <div class="service-actions">
-                            <a href="contact.html?service=website" class="btn btn-primary">
-                                <i class="fas fa-arrow-right"></i>
-                                Get Started
-                            </a>
-                            <a href="payment.html#pay-website" class="btn btn-secondary btn-pay">
-                                <i class="fab fa-paypal"></i>
-                                Pay Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Service 6: Electronic Repair Services -->
-            <div class="service-card" id="repairs">
-                <div class="service-number">06</div>
-                <div class="service-content">
-                    <div class="service-icon">
-                        <i class="fas fa-tools"></i>
-                    </div>
-                    <h2>Electronic Repair Services</h2>
-                    <p class="service-description">
-                        Professional repair services for smartphones, tablets, and laptops. From cracked screens to battery replacements, I provide reliable repairs for Apple and Android devices with quality parts and fast turnaround.
-                    </p>
-                    <div class="service-features">
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>iPhone & Android screen repairs</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Battery replacements</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Tablet & iPad repairs</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Laptop hardware repairs</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Data recovery assistance</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check"></i>
-                            <span>Free diagnostics & estimates</span>
-                        </div>
-                    </div>
-                    <div class="service-footer">
-                        <div class="service-price">
-                            <span class="price-label">Starting at</span>
-                            <span class="price-value">$49</span>
-                        </div>
-                        <div class="service-actions">
-                            <a href="repairs.html" class="btn btn-primary">
-                                <i class="fas fa-arrow-right"></i>
-                                View Repairs
-                            </a>
-                            <a href="payment.html#pay-repairs" class="btn btn-secondary btn-pay">
-                                <i class="fab fa-paypal"></i>
-                                Pay Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
+        <article class="service" id="office-tools">
+          <h2>Private office tools <span class="tag">By request</span></h2>
+          <p class="sub">For professional offices that want their files, passwords and team chat on their own private server.</p>
+          <div class="meta">
+            <span class="price">From $10 per user/month ($99 minimum)</span>
+            <span class="price">Setup: from $500</span>
+          </div>
+          <ul>
+            <li>File sharing and sync (Nextcloud)</li>
+            <li>Team password vault</li>
+            <li>Private team chat</li>
+            <li>User setup, updates and daily offsite backups</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <!-- Free Consultation Section -->
-    <section class="consultation-section">
-        <div class="container">
-            <div class="consultation-card">
-                <div class="consultation-content">
-                    <div class="consultation-icon">
-                        <i class="fas fa-comments"></i>
-                    </div>
-                    <div class="consultation-text">
-                        <h2>Need a Special Repair?</h2>
-                        <p>Have an unusual device or complex repair that's not listed? Get a free consultation to discuss your specific needs. I handle custom repairs, vintage electronics, and specialty devices.</p>
-                    </div>
-                    <a href="contact.html?service=consultation" class="btn btn-primary btn-large">
-                        <i class="fas fa-calendar-check"></i>
-                        Free Consultation
-                    </a>
-                </div>
-            </div>
-        </div>
+    <section class="alt">
+      <div class="wrap">
+        <h2>Common questions</h2>
+        <details>
+          <summary>When can I reach you?</summary>
+          <p>Support runs during business hours, Monday to Friday. Messages get a reply within one business day, and outages flagged by monitoring are looked at first.</p>
+        </details>
+        <details>
+          <summary>Is there a long contract?</summary>
+          <p>Monthly services are month to month after setup. Every client gets a written service agreement that sets out what is included.</p>
+        </details>
+        <details>
+          <summary>How do I pay?</summary>
+          <p>You get an invoice for the setup fee and then a monthly invoice.</p>
+        </details>
+        <details>
+          <summary>Where is my data kept?</summary>
+          <p>On a private cloud server set up just for your business, with daily backups. It is not shared with other clients.</p>
+        </details>
+      </div>
     </section>
 
-    <!-- Process Section -->
-    <section class="process-section">
-        <div class="container">
-            <h2 class="section-title">How It Works</h2>
-            <p class="section-subtitle">From concept to deployment in 4 simple steps</p>
-            
-            <div class="process-grid">
-                <div class="process-step">
-                    <div class="step-number">1</div>
-                    <h3>Discovery</h3>
-                    <p>We discuss your goals, target audience, and requirements. I provide honest feedback and a fixed-price quote.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">2</div>
-                    <h3>Design & Build</h3>
-                    <p>I create your solution using modern tech. You'll see progress via staging URL with regular updates.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">3</div>
-                    <h3>Review & Refine</h3>
-                    <p>Thorough testing across devices. We make revisions based on your feedback until you're satisfied.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">4</div>
-                    <h3>Launch & Support</h3>
-                    <p>Deployment, SSL setup, and documentation. 30-day bug fixes included, ongoing support available.</p>
-                </div>
-            </div>
+    <section class="cta">
+      <div class="wrap">
+        <h2>Not sure what you need?</h2>
+        <p>Book a free 15-minute call. I'll tell you plainly what would help and what it costs.</p>
+        <div class="actions">
+          <a class="btn" href="tel:+13056099319">Call 305-609-9319</a>
+          <a class="btn ghost" href="contact.html">Send a message</a>
         </div>
+      </div>
     </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <h2>Ready to Build?</h2>
-            <p>Let's discuss your project and create something amazing together.</p>
-            <div class="cta-buttons">
-                <a href="contact.html" class="btn btn-primary btn-large">
-                    <i class="fas fa-rocket"></i>
-                    Start Your Project
-                </a>
-                <a href="portfolio.html" class="btn btn-secondary btn-large">
-                    <i class="fas fa-briefcase"></i>
-                    View Portfolio
-                </a>
-            </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h4>GmanGizmos</h4>
+          <p>Managed IT for South Florida small offices: website and app hosting, business VPN, uptime monitoring and more.</p>
+          <p>Veteran owned and operated. Services provided by Divine Electrical Services LLC.</p>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>GmanGizmos</h4>
-                    <p>Professional software development services by military veteran C.A Gordon. Building digital solutions with precision and purpose.</p>
-                    <div class="social-links">
-                        <a href="mailto:divineelectricsllc@gmail.com" aria-label="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                        <a href="https://github.com/GWizard98" target="_blank" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/cristion-gordon-53a111262" target="_blank" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h4>Navigation</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="#saas">SaaS Platforms</a></li>
-                        <li><a href="#fintech">Fintech Development</a></li>
-                        <li><a href="#security">Cybersecurity</a></li>
-                        <li><a href="#enterprise">Enterprise Apps</a></li>
-                        <li><a href="#websites">Business Websites</a></li>
-                        <li><a href="#repairs">Electronic Repairs</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <ul class="footer-links">
-                        <li>C.A Gordon</li>
-                        <li><a href="tel:+17866725585">786-672-5585</a></li>
-                        <li><a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 GmanGizmos Web Development. All rights reserved.</p>
-                <p>Built with JavaScript, Matrix Rain, and ☕</p>
-            </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="js/matrix-rain.js"></script>
-    <script src="js/main.js"></script>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#hosting">Website and app hosting</a></li>
+            <li><a href="services.html#vpn">Business VPN</a></li>
+            <li><a href="services.html#monitoring">Uptime monitoring</a></li>
+            <li><a href="services.html#cameras">Camera remote access</a></li>
+            <li><a href="services.html#office-tools">Private office tools</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Phone: <a href="tel:+13056099319">305-609-9319</a></p>
+          <p>Email: <a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a></p>
+          <p>Serving Miami-Dade and Broward</p>
+        </div>
+      </div>
+      <div class="legal">&copy; 2026 GmanGizmos, a service of Divine Electrical Services LLC. All rights reserved.</div>
+    </div>
+  </footer>
 </body>
 </html>

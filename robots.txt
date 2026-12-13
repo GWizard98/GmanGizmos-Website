@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gmangizmos.site/sitemap.xml
