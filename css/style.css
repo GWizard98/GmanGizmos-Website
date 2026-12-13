@@ -113,7 +113,7 @@ footer.site p{color:var(--muted);margin:0 0 8px}
 }
 
 /* matrix rain background (from the original site) */
-#matrixCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;opacity:.12;pointer-events:none}
+#matrixCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;opacity:.22;pointer-events:none}
 .topbar,main,footer.site{position:relative;z-index:1}
 
 /* animations (from the original site) */

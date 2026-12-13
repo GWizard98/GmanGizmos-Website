@@ -37,11 +37,11 @@ class MatrixRain {
         this.columns = Math.floor(this.canvas.width / this.fontSize);
         this.drops = Array(this.columns).fill(1);
         
-        // Colors - cyan theme matching GmanGizmos
+        // Colors - neon green
         this.colors = [
-            'rgba(0, 212, 255, ',   // Cyan
-            'rgba(0, 255, 136, ',   // Green  
-            'rgba(0, 102, 255, '    // Blue
+            'rgba(57, 255, 20, ',   // Neon green
+            'rgba(0, 255, 65, ',    // Matrix green
+            'rgba(124, 255, 0, '    // Lime
         ];
         
         this.start();
