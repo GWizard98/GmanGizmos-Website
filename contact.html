@@ -1,197 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | GmanGizmos Web Development</title>
-    <meta name="description" content="Get in touch with GmanGizmos for your software development project. Professional consultation and custom quotes.">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | GmanGizmos</title>
+  <meta name="description" content="Call 305-609-9319 or email divineelectricsllc@gmail.com.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Matrix Rain Canvas -->
-    <canvas id="matrixCanvas"></canvas>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <span class="logo-g">G</span>manGizmos
-            </a>
-            <button class="mobile-menu-toggle" id="mobileMenuToggle">
-                <i class="fas fa-bars"></i>
-            </button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="services.html" class="nav-link">Services</a></li>
-                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
-                <li><a href="about.html" class="nav-link">About</a></li>
-                <li><a href="contact.html" class="nav-link active">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Contact Section -->
-    <section class="contact-section">
-        <div class="container">
-            <div class="tech-stack">
-                <span>JavaScript</span>
-                <span>React</span>
-                <span>GSAP</span>
-                <span>HTML/CSS</span>
-                <span>Firebase</span>
-                <span>Node.js</span>
-                <span>Git</span>
-                <span>Responsive Design</span>
-            </div>
-
-            <h1>Start Your Project Today</h1>
-            <p class="subtitle">Ready to bring your vision to life? Let's discuss your project and create something amazing.</p>
-
-            <form id="contactForm" class="contact-form">
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Your Name"
-                    required
-                >
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Your Email"
-                    required
-                >
-
-                <select id="service" name="service" required>
-                    <option value="" disabled selected>Select Service Type</option>
-                    <option value="saas">SaaS Platform Development</option>
-                    <option value="fintech">Fintech & Trading System Development</option>
-                    <option value="security">Cybersecurity Solutions</option>
-                    <option value="enterprise">Enterprise Web Applications</option>
-                    <option value="website">Custom Business Website</option>
-                    <option value="repairs">Electronic Repair Services</option>
-                    <option value="consultation">Free Consultation (Special Repairs)</option>
-                    <option value="other">Other</option>
-                </select>
-
-                <select id="budget" name="budget" required>
-                    <option value="" disabled selected>Budget Range</option>
-                    <option value="1k-3k">$1,000 - $3,000</option>
-                    <option value="3k-5k">$3,000 - $5,000</option>
-                    <option value="5k-10k">$5,000 - $10,000</option>
-                    <option value="10k+">$10,000+</option>
-                    <option value="discuss">Let's Discuss</option>
-                </select>
-
-                <textarea
-                    id="message"
-                    name="message"
-                    placeholder="Tell me about your project..."
-                    rows="6"
-                    required
-                ></textarea>
-
-                <button type="submit" class="btn btn-primary btn-large">
-                    SEND MESSAGE
-                </button>
-            </form>
-
-            <div class="contact-info">
-                <div class="info-item">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a>
-                </div>
-                <div class="info-item">
-                    <i class="fas fa-phone"></i>
-                    <a href="tel:+17866725585">786-672-5585</a>
-                </div>
-                <div class="info-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <span>Miami, Florida</span>
-                </div>
-            </div>
-
-            <!-- PayPal Payment Section (shown after form submission) -->
-            <div id="paymentSection" class="payment-section" style="display: none;">
-                <h2>Secure Payment via PayPal</h2>
-                <p>Ready to get started? Make your deposit or full payment securely through PayPal.</p>
-
-                <div id="paypal-button-container"></div>
-
-                <p class="payment-note">
-                    <i class="fas fa-shield-alt"></i>
-                    Secure payment processing powered by PayPal. We never see your card details.
-                </p>
-            </div>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <a href="tel:+13056099319">Call 305-609-9319</a>
+      <a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="index.html">Gman<span>Gizmos</span></a>
+      <nav aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="btn small" href="tel:+13056099319">Call now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Contact</h1>
+        <p class="lead">Call, email or send a message. I reply within one business day.</p>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>GmanGizmos</h4>
-                    <p>Professional software development services by military veteran C.A Gordon. Building digital solutions with precision and purpose.</p>
-                    <div class="social-links">
-                        <a href="mailto:divineelectricsllc@gmail.com" aria-label="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                        <a href="https://github.com/GWizard98" target="_blank" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/cristion-gordon-53a111262" target="_blank" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h4>Navigation</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="portfolio.html">Portfolio</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="services.html#saas">SaaS Platforms</a></li>
-                        <li><a href="services.html#fintech">Fintech Development</a></li>
-                        <li><a href="services.html#security">Cybersecurity</a></li>
-                        <li><a href="services.html#enterprise">Enterprise Apps</a></li>
-                        <li><a href="services.html#websites">Business Websites</a></li>
-                        <li><a href="repairs.html">Electronic Repairs</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <ul class="footer-links">
-                        <li>C.A Gordon</li>
-                        <li><a href="tel:+17866725585">786-672-5585</a></li>
-                        <li><a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 GmanGizmos Web Development. All rights reserved.</p>
-                <p>Built with JavaScript, Matrix Rain, and ☕</p>
-            </div>
+    <section>
+      <div class="wrap">
+        <div class="contact-ways">
+          <div class="card">
+            <h3>Phone</h3>
+            <a href="tel:+13056099319">305-609-9319</a>
+          </div>
+          <div class="card">
+            <h3>Email</h3>
+            <a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a>
+          </div>
+          <div class="card">
+            <h3>Service area</h3>
+            <p>Miami-Dade and Broward</p>
+          </div>
         </div>
-    </footer>
 
-    <!-- Scripts -->
-    <script src="js/matrix-rain.js"></script>
-    <script src="js/main.js"></script>
+        <h2>Send a message</h2>
+        <p class="sub">This opens your email app with your message filled in, ready to send.</p>
+        <form class="contact" id="contact-form" action="mailto:divineelectricsllc@gmail.com" method="post" enctype="text/plain">
+          <div class="row2">
+            <label>Your name<input name="name" required autocomplete="name"></label>
+            <label>Business name<input name="business" autocomplete="organization"></label>
+          </div>
+          <div class="row2">
+            <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+            <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          </div>
+          <label>Service
+            <select name="service">
+              <option>Website and app hosting</option>
+              <option>Business VPN</option>
+              <option>Uptime monitoring</option>
+              <option>Camera remote access</option>
+              <option>Private office tools</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" required></textarea></label>
+          <div><button class="btn" type="submit">Send message</button></div>
+          <p class="form-msg" id="form-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
     <script src="js/contact.js"></script>
-
-    <!-- PayPal SDK -->
-    <script src="https://www.paypal.com/sdk/js?client-id=YOUR_PAYPAL_CLIENT_ID&currency=USD"></script>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h4>GmanGizmos</h4>
+          <p>Managed IT for South Florida small offices: website and app hosting, business VPN, uptime monitoring and more.</p>
+          <p>Veteran owned and operated. Services provided by Divine Electrical Services LLC.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#hosting">Website and app hosting</a></li>
+            <li><a href="services.html#vpn">Business VPN</a></li>
+            <li><a href="services.html#monitoring">Uptime monitoring</a></li>
+            <li><a href="services.html#cameras">Camera remote access</a></li>
+            <li><a href="services.html#office-tools">Private office tools</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Phone: <a href="tel:+13056099319">305-609-9319</a></p>
+          <p>Email: <a href="mailto:divineelectricsllc@gmail.com">divineelectricsllc@gmail.com</a></p>
+          <p>Serving Miami-Dade and Broward</p>
+        </div>
+      </div>
+      <div class="legal">&copy; 2026 GmanGizmos, a service of Divine Electrical Services LLC. All rights reserved.</div>
+    </div>
+  </footer>
 </body>
 </html>

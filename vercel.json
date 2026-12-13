@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    { "source": "/portfolio.html", "destination": "/work.html", "permanent": true },
+    { "source": "/portfolio", "destination": "/work.html", "permanent": true },
+    { "source": "/repairs.html", "destination": "/contact.html", "permanent": true },
+    { "source": "/repairs", "destination": "/contact.html", "permanent": true },
+    { "source": "/payment.html", "destination": "/contact.html", "permanent": true },
+    { "source": "/payment", "destination": "/contact.html", "permanent": true },
+    { "source": "/payment-success.html", "destination": "/contact.html", "permanent": true },
+    { "source": "/payment-cancelled.html", "destination": "/contact.html", "permanent": true }
+  ]
+}
